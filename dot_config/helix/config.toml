@@ -1,0 +1,49 @@
+theme = "dracula"
+
+[editor]
+# line-number = "relative"
+scrolloff = 10
+middle-click-paste = false
+cursorline = true
+# end-of-line-diagnostics = "hint"
+continue-comments = false
+bufferline = "multiple"
+
+[editor.statusline]
+mode.normal = "NORMAL"
+mode.insert = "INSERT"
+mode.select = "SELECT"
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[editor.indent-guides]
+render = true
+
+[editor.lsp]
+# display-inlay-hints = true
+
+[editor.inline-diagnostics]
+# cursor-line = "warning"
+# other-lines = "warning"
+
+[editor.soft-wrap]
+enable = true
+# wrap-at-text-width = true
+
+[keys.normal]
+"@" = ":buffer-close"
+
+[keys.normal.g]
+left = "goto_line_start"
+down = "move_line_down"
+up = "move_line_up"
+right = "goto_line_end"
+
+[keys.select.g]
+left = "goto_line_start"
+down = "move_line_down"
+up = "move_line_up"
+right = "goto_line_end"
